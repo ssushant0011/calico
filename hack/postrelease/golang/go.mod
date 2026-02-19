@@ -10,7 +10,7 @@ require (
 	github.com/regclient/regclient v0.8.3
 	github.com/stretchr/testify v1.10.0
 	gopkg.in/yaml.v3 v3.0.1
-	helm.sh/helm/v3 v3.17.3
+	helm.sh/helm/v3 v3.18.5
 )
 
 require (
@@ -29,7 +29,8 @@ require (
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/sirupsen/logrus v1.9.3 // indirect
-	github.com/ulikunitz/xz v0.5.12 // indirect
-	golang.org/x/sys v0.31.0 // indirect
-	sigs.k8s.io/yaml v1.4.0 // indirect
+	github.com/ulikunitz/xz v0.5.14 // indirect
+	go.yaml.in/yaml/v2 v2.4.2 // indirect
+	golang.org/x/sys v0.34.0 // indirect
+	sigs.k8s.io/yaml v1.5.0 // indirect
 )
